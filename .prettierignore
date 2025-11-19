@@ -1,0 +1,31 @@
+# dependencies
+node_modules
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# build output
+dist
+build
+.next
+out
+
+# cache
+.cache
+.parcel-cache
+.eslintcache
+
+# coverage
+coverage
+
+# env files
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+
+# OS
+.DS_Store
+
