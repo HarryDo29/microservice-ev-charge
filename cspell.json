@@ -1,0 +1,19 @@
+{
+  "version": "0.2",
+  "language": "en, vi",
+  "words": [
+    "PAYOS",
+    "MOMO",
+    "ZALO",
+    "nestjs",
+    "typeorm",
+    "argon",
+    "ioredis",
+    "microservice",
+    "Mennekes",
+    "CHADEMO",
+    "CHAdeMO",
+    "TESLA"
+  ],
+  "ignorePaths": ["node_modules", "dist", "*.log", "package-lock.json"]
+}
